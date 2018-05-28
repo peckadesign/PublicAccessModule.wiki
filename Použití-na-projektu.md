@@ -1,4 +1,4 @@
-Klíče nejsou součástí repozitáře projektu a nastavují se lokálně v konfiguračním souboru local.neon.
+Klíče pro generování tokenů nejsou součástí repozitáře projektu a nastavují se lokálně v konfiguračním souboru local.neon.
 
 ### Nastavení na lokálu
 

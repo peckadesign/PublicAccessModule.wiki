@@ -8,6 +8,6 @@ Dvojici klíčů jednodušše vygenerujeme přes následující příkaz. Přík
 
 Výsledkem jsou soubory public_access_public_key.pem a public_access_private_key.pem, které musíme zaregistrovat v aplikaci v souboru local.neon.
 
-pdPublicAccess:
-	privateKey: %appDir%/../keys/public_access_private_key.pem
-	publicKey: %appDir%/../keys/public_access_public_key.pem
+> pdPublicAccess:
+> 	privateKey: %appDir%/../keys/public_access_private_key.pem
+> 	publicKey: %appDir%/../keys/public_access_public_key.pem
